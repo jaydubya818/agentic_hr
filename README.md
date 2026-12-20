@@ -45,6 +45,8 @@ Before contributing or using an AI coding assistant, read:
 | [`docs/SMOKE_TEST_CHECKLIST.md`](./docs/SMOKE_TEST_CHECKLIST.md) | Pre-demo manual smoke checklist |
 | [`docs/PILOT_PERSISTENCE_RELEASE.md`](./docs/PILOT_PERSISTENCE_RELEASE.md) | Next engineering milestone |
 | [`docs/WORKFORCE_INTELLIGENCE.md`](./docs/WORKFORCE_INTELLIGENCE.md) | Workforce Intelligence extension (Phase WI) |
+| [`docs/PRD_V2_GATE.md`](./docs/PRD_V2_GATE.md) | PRD v2 gate for a potential Agentic HRIS core (H6), gated pending leadership approval |
+| [`docs/NIGHTLY-BACKLOG.md`](./docs/NIGHTLY-BACKLOG.md) | Larger initiatives found by maintenance runs, tracked so they aren't re-proposed |
 
 ---
 
