@@ -16,8 +16,8 @@ describe('selectMockResponseText', () => {
   });
 
   it('matches scenario keywords case-insensitively', () => {
-    const scenario = employeeGrowth.scenarios[0];
-    const keyword = scenario.keywords[0];
+    const scenario = employeeGrowth.scenarios[0]!;
+    const keyword = scenario.keywords[0]!;
     expect(selectMockResponseText('employee-growth', keyword.toUpperCase())).toBe(
       scenario.response,
     );
